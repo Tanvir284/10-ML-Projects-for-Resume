@@ -1,24 +1,18 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>10 ML Projects for Resume by Study Mart & aiQuest Intelligence</title>
+  <title>ML Projects for Resume by Study Mart & aiQuest Intelligence</title>
 </head>
 <body>
-  <h1>10 ML Projects for Resume by Study Mart & aiQuest Intelligence</h1>
-  <p>Welcome to the <strong>10 ML Projects for Resume</strong> repository! This repository contains ten machine learning projects that are perfect for showcasing your skills on your resume. These projects have been curated by Study Mart and aiQuest Intelligence.</p>
+  <h1>ML Projects for Resume by Study Mart & aiQuest Intelligence</h1>
+  <p>Welcome to the <strong>ML Projects for Resume</strong> repository! This repository contains machine learning projects that are perfect for showcasing your skills on your resume. These projects have been curated by Study Mart and aiQuest Intelligence.</p>
 
-  <h2>Projects Topics Included</h2>
+  <h2>Available Projects</h2>
   <ul>
-    <li>Data Cleaning and Preprocessing</li>
-    <li>Exploratory Data Analysis (EDA)</li>
-    <li>Regression Analysis</li>
-    <li>Classification Techniques</li>
-    <li>Clustering Algorithms</li>
-    <li>Natural Language Processing (NLP)</li>
-    <li>Time Series Forecasting</li>
-    <li>Image Processing and Computer Vision</li>
-    <li>Deep Learning with Neural Networks</li>
-    <li>Reinforcement Learning</li>
+    <li><strong>Time Series Forecasting</strong>: <code>Time Series Forcasting.ipynb</code> (Topics: Time Series Forecasting, Regression Analysis)</li>
+    <li><strong>Breast Cancer Prediction</strong>: <code>Breast Cancer Prediction using PyCaret.ipynb</code> (Topic: Classification Techniques)</li>
+    <li><strong>Market Basket Analysis</strong>: <code>Market Basket Analysis using K-Means Cluster Algorithm.ipynb</code> (Topic: Clustering Algorithms)</li>
+    <li><strong>Fake News Classification</strong>: <code>NLP - Fake News Classification using Machine Learning Classifier.ipynb</code> (Topic: Natural Language Processing) <br><em>Note: This project requires the <code>WELFake_Dataset.csv</code> dataset. Please refer to <code>Datasets/fake news dataset.txt</code> for the download link.</em></li>
   </ul>
 
   <h2>Repository Link</h2>
